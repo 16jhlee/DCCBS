@@ -14,11 +14,12 @@ and corridor reasoning).
 If you use this code in your work, please cite our paper:
 
 ```bibtex
-@article{dccbs,
-  title   = {In-Depth Cluster Conflict-Based Search for Multi-Agent Path Finding},
-  author  = {<AUTHORS>},
-  journal = {<VENUE>},
-  year    = {<YEAR>}
+@article{lee2026depth,
+  title={In-Depth Cluster Conflict-Based Search for Multi-Agent Path Finding},
+  author={Lee, Jaeho and Park, Junwoo and Jeong, Byeong-Min and Jang, Dae-Sung and Choi, Han-Lim},
+  journal={IEEE Transactions on Automation Science and Engineering},
+  year={2026},
+  publisher={IEEE}
 }
 ```
 
