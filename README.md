@@ -136,10 +136,6 @@ Please install them properly. Once installed, please go to the "/analysis" folde
       ```
 
 
-## Contact
-For any question, please contact <YOUR NAME> (<your.email@domain>).
-
-
 ## License
 The software is released under the USC – Research License. See the LICENSE file for details.
 
